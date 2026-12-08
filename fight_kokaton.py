@@ -225,10 +225,10 @@ def main():
             return
 
         for i, bomb in enumerate(bombs):
-          for j, beam in enumerate(beams):  
+          for z, beam in enumerate(beams):  
             if beam is not None:
                 if beam.rct.colliderect(bomb.rct):  # ビームと爆弾の衝突判定
-                    beams[j] = None
+                    beams[z] = None
                     bombs[i] = None
                     bird.change_img(6, screen)
                     score.score += 1
